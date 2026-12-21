@@ -23,6 +23,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [Lemonade](https://github.com/lemonade-sdk/lemonade) - Local model server that installs as a service and exposes OpenAI-, Anthropic- and Ollama-compatible APIs.
 - [llama-cpp-python](https://github.com/abetlen/llama-cpp-python) - Python bindings for llama.cpp that include an OpenAI-compatible web server (`python -m llama_cpp.server`).
 - [llama.cpp server](https://github.com/ggml-org/llama.cpp/tree/master/tools/server) - The `llama-server` HTTP server from llama.cpp, with OpenAI-compatible chat, completion and embedding endpoints and an Anthropic-compatible `/v1/messages` endpoint.
+- [LMDeploy](https://github.com/InternLM/lmdeploy) - Toolkit for compressing, deploying and serving LLMs, with OpenAI- and Anthropic-compatible API endpoints.
 - [LocalAI](https://github.com/mudler/LocalAI) - Runs open models for text, images, audio and embeddings behind one API in the OpenAI and Anthropic formats.
 - [mistral.rs](https://github.com/EricLBuehler/mistral.rs) - Rust inference engine whose `mistralrs serve` command exposes OpenAI-compatible endpoints and Anthropic-compatible Messages endpoints.
 - [MLX LM](https://github.com/ml-explore/mlx-lm) - Package for running language models on Apple silicon with MLX, including an OpenAI-compatible HTTP server.
